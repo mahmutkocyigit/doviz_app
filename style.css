@@ -1,9 +1,5 @@
-/* =====================================================
-   Döviz Çevirici - style.css
-   Modern, glassmorphism tasarım
-   ===================================================== */
 
-/* --- Google Font & Temel Değişkenler --- */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
@@ -28,7 +24,6 @@
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* --- Reset & Body --- */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -44,7 +39,6 @@ body {
   position: relative;
 }
 
-/* --- Arka Plan Blob'ları (dekorasyon) --- */
 .bg-blob {
   position: fixed;
   border-radius: 50%;
@@ -89,7 +83,6 @@ body {
   100% { transform: translate(30px, 20px) scale(1.1); }
 }
 
-/* --- Ana Kart --- */
 .converter-card {
   position: relative;
   z-index: 1;
@@ -116,7 +109,6 @@ body {
   }
 }
 
-/* --- Başlık Bölümü --- */
 .icon-badge {
   display: inline-flex;
   align-items: center;
@@ -149,7 +141,6 @@ body {
   font-weight: 400;
 }
 
-/* --- Kur Güncelleme Barı --- */
 .rate-update-bar {
   background: rgba(255,255,255,0.04);
   border: 1px solid var(--glass-border);
@@ -170,7 +161,7 @@ body {
   color: var(--text-muted);
 }
 
-/* --- Özel Label --- */
+
 .custom-label {
   display: block;
   font-size: 0.72rem;
@@ -181,7 +172,6 @@ body {
   margin-bottom: 8px;
 }
 
-/* --- Miktar Input --- */
 .input-group-custom {
   position: relative;
   display: flex;
@@ -224,7 +214,6 @@ body {
   pointer-events: none;
 }
 
-/* --- Select --- */
 .select-wrapper {
   position: relative;
 }
@@ -266,7 +255,6 @@ body {
   pointer-events: none;
 }
 
-/* --- Swap Butonu --- */
 .swap-btn-wrapper {
   display: flex;
   justify-content: center;
@@ -299,7 +287,6 @@ body {
 
 .swap-btn:active { transform: rotate(180deg) scale(0.95); }
 
-/* --- Sonuç Kartı --- */
 .result-card {
   background: var(--result-bg);
   border: 1px solid rgba(108, 99, 255, 0.3);
@@ -352,7 +339,6 @@ body {
   margin-top: 4px;
 }
 
-/* --- Kur Badge --- */
 .rate-badge-row { margin-top: 12px; }
 
 .rate-badge {
@@ -367,7 +353,6 @@ body {
   border-radius: 50px;
 }
 
-/* --- Spinner --- */
 .custom-spinner {
   display: flex;
   justify-content: center;
@@ -388,7 +373,6 @@ body {
   to { transform: rotate(360deg); }
 }
 
-/* --- Hızlı Erişim --- */
 .quick-label {
   font-size: 0.72rem;
   font-weight: 600;
@@ -419,7 +403,6 @@ body {
   transform: translateY(-1px);
 }
 
-/* --- Footer --- */
 .card-footer-custom {
   border-top: 1px solid var(--glass-border);
   padding-top: 16px;
@@ -436,7 +419,6 @@ body {
 
 .card-footer-custom a:hover { color: var(--accent); }
 
-/* --- Uyarı (Alert) --- */
 .alert-warning {
   background: rgba(255, 193, 7, 0.12);
   border-color: rgba(255, 193, 7, 0.3);
@@ -445,7 +427,6 @@ body {
   border-radius: var(--radius-sm);
 }
 
-/* --- Sonuç değişim animasyonu --- */
 .result-flash {
   animation: resultFlash 0.4s ease;
 }
@@ -456,7 +437,6 @@ body {
   100% { transform: scale(1);    opacity: 1; }
 }
 
-/* --- Responsive --- */
 @media (max-width: 520px) {
   .converter-card { padding: 28px 20px; }
   .app-title { font-size: 1.4rem; }
